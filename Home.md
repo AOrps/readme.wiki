@@ -1,12 +1,17 @@
 # readme
 AOrps Emoji Standard for creating aesthetically pleasing READMEs
 
+---
+
 ```txt
 Key:
 * : Must have
 + : Recommended
 | : or (ex. Build or How to Build)
 ```
+
+---
+
 ## :pushpin: Motivation 
 
 ## :memo: Description*
@@ -32,4 +37,7 @@ Key:
 ## :wrench: Configurations
 
 ---
+
 Cool way to use emoji's in commits: https://gitmoji.dev/
+
+---
