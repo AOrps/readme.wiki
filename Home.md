@@ -2,8 +2,10 @@
 AOrps Emoji Standard for creating aesthetically pleasing READMEs
 
 ```txt
+Key:
 * : Must have
 + : Recommended
+| : or (ex. Build or How to Build)
 ```
 ## :pushpin: Motivation 
 
