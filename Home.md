@@ -17,7 +17,7 @@ Key:
 
 ## :triangular_ruler: Architecture
 
-## ## (:tram: | :bricks: ) Infrastructure
+## (:tram: | :bricks: ) Infrastructure
 
 ## :microscope: Technologies+
 
