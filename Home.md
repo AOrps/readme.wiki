@@ -17,7 +17,7 @@ Key:
 
 ## :triangular_ruler: Architecture
 
-## :tram: Infrastructure
+## ## (:tram: | :bricks: ) Infrastructure
 
 ## :microscope: Technologies+
 
@@ -31,5 +31,5 @@ Key:
 
 ## :wrench: Configurations
 
-
-<!-- https://gitmoji.dev/   : use this somehow -->
+---
+Cool way to use emoji's in commits: https://gitmoji.dev/
